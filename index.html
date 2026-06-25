@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una invitación especial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="pantalla-inicio" class="container">
+        <h1>Hola Xim</h1>
+        <img style="height: 300px;" src="img/hi.jpg" alt=""><br>
+        <button id="btn-ingresar">Ingresar</button>
+    </div>
+
+    <div id="pantalla-invitacion" class="container oculto">
+        <h1 id="titulo">¿Te gustaría salir en una cita conmigo el VIERNES!!!!!!? </h1>
+        <p id="subtitulo">Tiiiiiii?.</p>
+
+        <div class="botones">
+            <button id="btn-si">¡Sí, me encantaría!</button>
+            <button id="btn-no">No puedo</button>
+        </div>
+        <img style="height: 300px;" src="img/mmm.jpg" alt="">
+    </div>
+
+    <div id="pantalla-formulario" class="container oculto">
+        <h2>Sabia que dirias que Si !!!!</h2>
+        <p>jiji a onde amos???:</p>
+
+        <img style="height: 200px;" src="img/jiji.jpg" alt="">
+        <div class="form-group">
+            <label for="select-lugar">¿Lugar?</label>
+            <select id="select-lugar">
+                <option value="Bosque de Chapultepec">Bosque de Chapultepec</option>
+                <option value="Biblioteca Vasconcelos">Biblioteca Vasconcelos</option>
+                <option value="Bosque y Biblioteca">Bosque y Biblioteca</option>
+                <option value="A un Acuario">A un Acuario</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Punto de encuentro:</label>
+            <img src="img/Mexico_City_metro.svg" alt="Mapa del Metro CDMX" class="mapa-img">
+        </div>
+
+        <div class="form-group">
+            <label for="select-metro">¿En qué estación paso por ti?</label>
+            <select id="select-metro">
+                <option value="Acatitla">Acatitlan</option>
+                <option value="Agricola Oriental">Agricola Oriental</option>
+                <option value="Allende">Allende</option>
+                <option value="Apatlaco">Apatlaco</option>
+                <option value="Aragon">Aragon</option>
+                <option value="Aculco">Aculco</option>
+                <option value="Auditorio">Auditorio</option>
+                <option value="Balbuena">Balbuena</option>
+                <option value="Balderas">Balderas</option>
+                <option value="Barranca del Muerto">Barranca del Muerto</option>
+                <option value="Bellas Artes">Bellas Artes</option>
+                <option value="Blvd. Pto. Aereo">Blvd. Pto. Aereo</option>
+                <option value="Bondojito">Bondojito</option>
+                <option value="Bosque de Aragon">Bosque de Aragon</option>
+                <option value="Buenavista">Buenavista</option>
+                <option value="Canal de San Juan">Canal de San Juan</option>
+                <option value="Canal del Norte">Canal del Norte</option>
+                <option value="Candelaria">Candelaria</option>
+                <option value="Centro Medico">Centro Medico</option>
+                <option value="Chabacano">Chabacano</option>
+                <option value="Chapultepec">Chapultepec</option>
+                <option value="Chilpancingo">Chilpancingo</option>
+                <option value="Ciudad Deportiva">Ciudad Deportiva</option>
+                <option value="Colegio Militar">Colegio Militar</option>
+                <option value="Constituyentes">Constituyentes</option>
+                <option value="Consulado">Consulado</option>
+                <option value="Coyoacan">Coyoacan</option>
+                <option value="Coyuya">Coyuya</option>
+                <option value="Cuatro Caminos">Cuatro Caminos</option>
+                <option value="Cuauhtemoc">Cuauhtemoc</option>
+                <option value="Cuitlahuac">Cuitlahuac</option>
+                <option value="Deportivo Oceania">Deportivo Oceania</option>
+                <option value="Division del Norte">Division del Norte</option>
+                <option value="Doctores">Doctores</option>
+                <option value="Eduardo Molina">Eduardo Molina</option>
+                <option value="Eje Central">Eje Central</option>
+                <option value="Ermita">Ermita</option>
+                <option value="Escuadron 201">Escuadron 201</option>
+                <option value="Etiopia">Etiopia</option>
+                <option value="Eugenia">Eugenia</option>
+                <option value="Fray Servando">Fray Servando</option>
+                <option value="Garibaldi">Garibaldi</option>
+                <option value="Gomez Farias">Gomez Farias</option>
+                <option value="Guelatao">Guelatao</option>
+                <option value="Guerrero">Guerrero</option>
+                <option value="Hangares">Hangares</option>
+                <option value="Hidalgo">Hidalgo</option>
+                <option value="Hospital 20 de Noviembre">Hospital 20 de Noviembre</option>
+                <option value="Hospital General">Hospital General</option>
+                <option value="Insurgentes">Insurgentes</option>
+                <option value="Insurgentes Sur">Insurgentes Sur</option>
+                <option value="Isabel la Catolica">Isabel la Catolica</option>
+                <option value="Iztacalco">Iztacalco</option>
+                <option value="Iztapalapa">Iztapalapa</option>
+                <option value="Jamaica">Jamaica</option>
+                <option value="Juanacatlan">Juanacatlan</option>
+                <option value="Juarez">Juarez</option>
+                <option value="La Raza">La Raza</option>
+                <option value="La Viga">La Viga</option>
+                <option value="Lagunilla">Lagunilla</option>
+                <option value="Lazaro Cardenas">Lazaro Cardenas</option>
+                <option value="Los Reyes">Los Reyes</option>
+                <option value="M. A. De Quevedo">M. A. De Quevedo</option>
+                <option value="Merced">Merced</option>
+                <option value="Mexicaltzingo">Mexicaltzingo</option>
+                <option value="Misterios">Misterios</option>
+                <option value="Mixcoac">Mixcoac</option>
+                <option value="Mixiuhca">Mixiuhca</option>
+                <option value="Moctezuma">Moctezuma</option>
+                <option value="Morelos">Morelos</option>
+                <option value="Nativitas">Nativitas</option>
+                <option value="Nezahualcoyotl">Nezahualcoyotl</option>
+                <option value="Niños Heroes">Niños Heroes</option>
+                <option value="Normal">Normal</option>
+                <option value="Obrera">Obrera</option>
+                <option value="Observatorio">Observatorio</option>
+                <option value="Oceania">Oceania</option>
+                <option value="Panteones">Panteones</option>
+                <option value="Pantitlan">Pantitlan</option>
+                <option value="Parque de los Venados">Parque de los Venados</option>
+                <option value="Patriotismo">Patriotismo</option>
+                <option value="Peñon Viejo">Peñon Viejo</option>
+                <option value="Pino Suarez">Pino Suarez</option>
+                <option value="Polanco">Polanco</option>
+                <option value="Popotla">Popotla</option>
+                <option value="Portales">Portales</option>
+                <option value="Puebla">Puebla</option>
+                <option value="R. Flores Magon">R. Flores Magon</option>
+                <option value="R. Rubio">R. Rubio</option>
+                <option value="Revolucion">Revolucion</option>
+                <option value="Salto del Agua">Salto del Agua</option>
+                <option value="San Antonio">San Antonio</option>
+                <option value="San Antonio Abad">San Antonio Abad</option>
+                <option value="San Cosme">San Cosme</option>
+                <option value="San Joaquin">San Joaquin</option>
+                <option value="San Juan de Letran">San Juan de Letran</option>
+                <option value="San Lazaro">San Lazaro</option>
+                <option value="San Pedro de los Pinos">San Pedro de los Pinos</option>
+                <option value="Santa Anita">Santa Anita</option>
+                <option value="Santa Marta">Santa Marta</option>
+                <option value="Sevilla">Sevilla</option>
+                <option value="Tacubaya">Tacubaya</option>
+                <option value="Tepalcates">Tepalcates</option>
+                <option value="Tepito">Tepito</option>
+                <option value="Terminal Aerea">Terminal Aerea</option>
+                <option value="Tlatelolco">Tlatelolco</option>
+                <option value="Valle Gomez">Valle Gomez</option>
+                <option value="Velodromo">Velodromo</option>
+                <option value="Viaducto">Viaducto</option>
+                <option value="Villa de Aragon">Villa de Aragon</option>
+                <option value="Villa de Cortes">Villa de Cortes</option>
+                <option value="Viveros">Viveros</option>
+                <option value="Xola">Xola</option>
+                <option value="Zapata">Zapata</option>
+                <option value="Zaragoza">Zaragoza</option>
+                <option value="Zocalo">Zocalo</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="select-hora">¿A qué hora nos vemos?</label>
+            <select id="select-hora">
+                <option value="8:00 AM">8:00 AM</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="10:30 AM">10:30 AM</option>
+            </select>
+        </div>
+
+        <button id="btn-confirmar">Confirmar</button>
+    </div>
+
+    <div id="pantalla-resumen" class="container oculto">
+        <div class="ticket">
+            <h2>Cita Confirmada </h2>
+            <p><strong>Lugar:</strong> <span id="resumen-lugar"></span></p>
+            <p><strong>Estación:</strong> Metro <span id="resumen-metro"></span></p>
+            <p><strong>Hora:</strong> <span id="resumen-hora"></span></p>
+            <div class="separador"></div>
+            <p class="instruccion">¡Tómale captura a esta pantalla y mándamela! 📸</p>
+
+
+            <h1>TE QUIERO MUCHO </h1>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

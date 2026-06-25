@@ -1,0 +1,162 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdf2f8;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #ec4899;
+}
+
+p {
+    color: #4b5563;
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s;
+    z-index: 10;
+}
+
+#btn-ingresar,
+#btn-si,
+#btn-confirmar {
+    background-color: #ec4899;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(236, 72, 153, 0.3);
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+#btn-ingresar:hover,
+#btn-si:hover,
+#btn-confirmar:hover {
+    transform: scale(1.05);
+}
+
+#btn-no {
+    background-color: #e5e7eb;
+    color: #374151;
+    position: relative;
+}
+
+.oculto {
+    display: none !important;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #374151;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #fbcfe8;
+    border-radius: 8px;
+    background-color: white;
+    color: #1f2937;
+    outline: none;
+    box-sizing: border-box;
+}
+
+select:focus {
+    border-color: #ec4899;
+}
+
+.mapa-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 2px solid #fbcfe8;
+    background-color: white;
+}
+
+.ticket {
+    background-color: white;
+    border: 2px dashed #ec4899;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ticket p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+.separador {
+    height: 2px;
+    background-color: #fbcfe8;
+    margin: 20px 0;
+}
+
+.instruccion {
+    font-size: 16px !important;
+    color: #6b7280 !important;
+    font-weight: bold;
+    margin-bottom: 0 !important;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    p,
+    .ticket p {
+        font-size: 16px;
+    }
+
+    .botones {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    button {
+        width: 80%;
+        max-width: 250px;
+    }
+}
